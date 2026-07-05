@@ -45,6 +45,7 @@ class SudokuBoard extends StatelessWidget {
                   int col = index % 9;
                   return SudokuCellWidget(
                     cell: game.board[row][col],
+                    selectedCell: game.selectedCell,
                     onTap: () => game.selectCell(row, col),
                   );
                 },
